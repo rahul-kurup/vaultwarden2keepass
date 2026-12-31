@@ -67,7 +67,6 @@ export class BitwardenExtractor {
 
     if (status === 'unauthenticated') {
       this.runCli('config server', this.url, 'Setting server url');
-      status = this.getStatus();
       console.log('✅ Set server to url:', this.url);
 
       this.runCli('login', '--apikey', 'Logging in with api key');
